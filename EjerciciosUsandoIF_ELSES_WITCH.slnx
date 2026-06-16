@@ -1,0 +1,22 @@
+<Solution>
+  <Project Path="1.NumerosNegativosPositivosCeros/20.ClasificacionDeIMC.csproj" />
+  <Project Path="1.NUmerosPositivosNegativosCeros/1.NUmerosPositivosNegativosCeros.csproj" />
+  <Project Path="2N_Par_Inpar/2.N_Par_Inpar.csproj" />
+  <Project Path="3.Mayor_de_edad/3.Mayor_de_edad.csproj" />
+  <Project Path="Calculadora_de_descuentos/Calculadora_de_descuentos.csproj" />
+  <Project Path="Calculo_de_impuestos/Calculo_de_impuestos.csproj" />
+  <Project Path="Calificacion_Aprobatoria/Calificacion_Aprobatoria.csproj" />
+  <Project Path="Clasificacion_de_angulos/Clasificacion_de_angulos.csproj" />
+  <Project Path="Clasificacion_de_Num/Clasificacion_de_Num.csproj" />
+  <Project Path="Comparacion_de_tres_longitudes/Comparacion_de_tres_longitudes.csproj" />
+  <Project Path="Comversion_de_horas_a_turnos/Comversion_de_horas_a_turnos.csproj" />
+  <Project Path="Conversion_de_calificaciones/Conversion_de_calificaciones.csproj" />
+  <Project Path="Descuento_por_edad/Descuento_por_edad.csproj" />
+  <Project Path="Dias_de_la_semana/Dias_de_la_semana.csproj" />
+  <Project Path="Evaluacion_de_temperatura/Evaluacion_de_temperatura.csproj" />
+  <Project Path="Mayor_entre_tres_numeros/Mayor_entre_tres_numeros.csproj" />
+  <Project Path="Multiplo_de_5/4.Multiplo_de_5.csproj" />
+  <Project Path="Numero_Mator_entre_dos/Numero_Mator_entre_dos.csproj" />
+  <Project Path="Tipo_de_triangulo/Tipo_de_triangulo.csproj" />
+  <Project Path="Verificacion_de_ano_bisiesto/Verificacion_de_ano_bisiesto.csproj" />
+</Solution>
